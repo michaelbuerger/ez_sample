@@ -1,0 +1,10 @@
+[package]
+name = "ez-sample"
+version = "0.1.0"
+edition = "2024"
+description = "ez-sample - streamlined sampling"
+readme = "README.md"
+repository = "https://github.com/michaelbuerger/ez-sample"
+license-file = "LICENSE"
+
+[dependencies]
