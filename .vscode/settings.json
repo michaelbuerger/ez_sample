@@ -1,0 +1,11 @@
+{
+  "rust-analyzer.diagnostics.warningsAsHint": [
+    "unused_variables", 
+    "dead_code", 
+    "unused_imports"
+  ],
+  "rust-analyzer.inlayHints.typeHints.enable": false,
+  "rust-analyzer.inlayHints.parameterHints.enable": false,
+  "rust-analyzer.inlayHints.chainingHints.enable": false,
+  "rust-analyzer.inlayHints.closingBraceHints.enable": false, // this can be useful for very nested code, but it interferes a lot
+}
