@@ -8,3 +8,10 @@ repository = "https://github.com/michaelbuerger/ez-sample"
 license-file = "LICENSE"
 
 [dependencies]
+anyhow = "1.0.99"
+eframe = "0.32.1" # egui framework
+egui = "0.32.1" # immediate mode GUI
+
+hound = "3.5.1" # WAVE (.wav) format support
+fundsp = "0.20.0" # signal processing etc
+cpal = "0.16.0" # low-level audio support
